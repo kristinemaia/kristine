@@ -1,5 +1,8 @@
 # TikTok-ul vechi → contul Art Flow (24 nov 2026)
 
+> **⚠️ Schimbat pe 27 nov (sesiunea „X account cleanup”):** contul mare (**@kmwellnessconcept**, ~43K) a fost curățat și a devenit cont de **lifestyle**: nume „Kristine Maia”, bio „Twitch Partner 🎮 Gym → stream, food & real life 🍝 Mobility: @kristinemaia11”. Arta nu mai e acolo. **@kristinemaia11** rămâne contul de mobilitate / Level Up. Regulă: fără conținut sugestiv, fără terapie, **fără același clip pe ambele conturi**. Art Flow primește, dacă vrea, un TikTok nou separat. Planul de mai jos rămâne doar ca idei pentru conținutul de artă.
+
+
 **Decizia:** îl salvăm, îl transformăm în contul de artă. Urmăritorii nu se șterg; videoclipurile pe care nu le mai vrem trec pe **„Doar eu”** (nu le ștergem, ca să nu pierdem istoricul contului).
 
 ## 1. Înainte (5 minute): cine te urmărește
