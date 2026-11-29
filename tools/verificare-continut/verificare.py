@@ -226,6 +226,14 @@ TEXTE = {
                     'I am an EU citizen. These pages also process my personal data, including data about my sex life, '
                     'without my consent (GDPR Articles 9 and 17).\n\nPlease reconsider and remove these URLs from Google '
                     'Search.\n\n{nume}\nDate: {azi}'),
+    'r_dmca_complet': ('Re: {subiect}',
+                       'Hello,\n\nThank you for your reply. Below is my DMCA notice with the list of direct URLs, one per line, in plain text.\n\n'
+                       '1. Copyrighted work: photos and videos of myself, created and owned by me, which were taken from my private accounts and uploaded without my permission.\n\n'
+                       '2. Infringing material (direct links only):\n{linkuri}\n\n'
+                       '3. Contact information:\nName: {nume}\nAddress: [business address]\nPhone: [phone number]\nEmail: {email}\n\n'
+                       '4. I have a good-faith belief that the use of the material in the manner complained of is not authorized by the copyright owner, its agent or the law.\n\n'
+                       '5. The information in this notification is accurate, and under penalty of perjury, I am the owner of the exclusive rights that are allegedly infringed.\n\n'
+                       'Signature: {nume}\nDate: {azi}'),
     'r_revin': ('Re: {subiect}',
                 'Hello,\n\nThank you for your reply. The content is still online at the links below. Please remove it, including '
                 'all copies, and confirm by email.\n\n{linkuri}\n\nI am the person shown, it was published without my consent, '
@@ -2412,6 +2420,8 @@ function raspunsPotrivit(x) {
   if (/being used to make money|monetiz|commercial|folosit pentru a face bani|câștiga bani/.test(t))
     return ['r_apel_bani', 'Google a refuzat pe motiv că pozele „fac bani” (vin din conturile plătite). Nu răspunzi la email: deschizi linkul „appeal” din mesaj și lipești textul de mai jos, după ce ai închis conturile vechi. În paralel: cererea de copyright și formularul UE (dreptul de a fi uitat).'];
   if (x.sters) return ['r_multumesc', 'Spun că au șters. Verifici linkurile, apoi le mulțumești și ceri să șteargă și copiile.'];
+  if (/(provide|send|list|give|include).{0,60}(url|link)|direct (url|link)|plain text|one url per line|specific (url|link)/.test(t) && /dmca|copyright/.test(t))
+    return ['r_dmca_complet', 'Cer notificarea DMCA completă, cu linkurile directe (doar paginile cu videoclipuri, nu căutări sau etichete), câte unul pe rând. Completezi adresa și telefonul (ale firmei) în text.'];
   if (/(provide|send|list|give|include).{0,60}(url|link)|direct (url|link)|plain text|one url per line|specific (url|link)/.test(t))
     return ['r_linkuri', 'Cer linkurile exacte: le trimiți lista, câte unul pe rând, în text simplu.'];
   if (/(ticket|request).{0,40}(created|opened|received)|we (have )?received|will (review|investigate|look into)|thank you for (your )?(report|contacting)/.test(t))
@@ -2424,6 +2434,7 @@ const RASPUNSURI = [
   ['', 'automat (după ce scrie în mesaj)'],
   ['r_multumesc', 'Au șters → mulțumesc + cer să șteargă și copiile'],
   ['r_linkuri', 'Cer linkurile → le trimit lista'],
+  ['r_dmca_complet', 'Cer DMCA complet + linkuri directe → notificarea DMCA completă'],
   ['r_confirmare', 'Nu spun nimic clar → cer confirmarea ștergerii'],
   ['r_revin', 'E încă online → insist'],
   ['r_escaladez', 'Refuză → nu accept, anunț plângerile (GDPR, poliție)'],
