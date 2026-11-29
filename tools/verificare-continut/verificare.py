@@ -1057,6 +1057,19 @@ ZILE_EMAIL = 365
 MAX_EMAILURI = 3000
 CUVINTE_EMAIL = ['dmca', 'takedown', 'removal', 'remove', 'removed', 'abuse', 'cloudflare', 'gdpr', 'copyright',
                  'infringement', 'consent', 'erasure', 'complaint', 'notice', 'ticket', 'stopncii', 'lumen']
+# Un email primit intră în evidență doar dacă e despre ștergere (reclamele și newsletterele care pomenesc un site nu intră).
+RELEVANT_RE = re.compile(r'dmca|take ?down|abuse|copyright|infring|remov|delet|gdpr|erasure|intimate|non-?consensual|ncii|'
+                         r'complaint|ticket|\btichet|content review|your request|you reported|consent|sir\d|ștergere|eliminar|solicitarea dvs', re.I)
+RECLAMA_RE = re.compile(r'unsubscribe|dezabon|newsletter|% off|black friday|sale\b|deal|discount|promo|wishlist|offer ends', re.I)
+
+
+def e_relevant(subiect, text):
+    t = (subiect or '') + ' ' + (text or '')[:3000]
+    if RECLAMA_RE.search(subiect or '') and not re.search(r'dmca|abuse|copyright|remov|ticket', subiect or '', re.I):
+        return False
+    return bool(RELEVANT_RE.search(t))
+
+
 STERS_RE = re.compile(r'(has|have|had) been (removed|deleted|taken down|disabled)|\b(we|i) (have )?(removed|deleted|took down)'
                       r'|content (was|is) removed|takedown (is )?(complete|processed)|action (was|has been) taken', re.I)
 DOMENII_CANAL = {'google': ('google.com',), 'bing': ('microsoft.com', 'bing.com'), 'gazda': ('cloudflare.com',)}
@@ -1278,6 +1291,8 @@ def potriveste_emailuri(stare, mesaje):
                         canal, tip = fir[_subiect_baza(m['subiect'])], 'raspuns'
             if not tip:
                 continue
+            if tip != 'trimis' and _subiect_baza(m['subiect']) not in fir and not e_relevant(m['subiect'], m['text']):
+                continue   # reclamă sau newsletter care doar pomenește site-ul
             k = (m['data'], cine, m['subiect'])
             if k in vechi:
                 continue
@@ -1563,7 +1578,7 @@ def vedere(stare, interactiv=False, token=''):
                           'cheie': x['data'] + '|' + x['cine'] + '|' + x['subiect'],
                           'linkuri': [u for u, e in stare['linkuri'].items() if domeniu(u) == dom and categorie(e) == 'activ'][:60]}
                          for dom, si in stare['site'].items() for x in (si.get('emailuri') or [])
-                         if x['tip'] != 'trimis' and zile_de_la(x['data']) <= 45
+                         if x['tip'] != 'trimis' and zile_de_la(x['data']) <= 45 and e_relevant(x['subiect'], x.get('text', ''))
                          and (x['data'] + '|' + x['cine'] + '|' + x['subiect']) not in set(stare.get('email_rezolvate') or [])],
                         key=lambda x: x['data'], reverse=True),
     }
@@ -2258,7 +2273,10 @@ function card(g) {
       h('h3', {}, g.domeniu), g.nou && h('span', {class: 'tag nou'}, '🆕 site nou'),
       g.gazda && h('span', {class: 'tag'}, 'găzduit: ' + g.gazda.nume),
       h('span', {class: 'mut'}, [on && on + ' online', nv && nr(nv, 'neverificat (blocat)', 'neverificate (blocat)')].filter(Boolean).join(' · ')),
-      h('button', {class: 'sec', onclick: e => copiaza(urls, e.target)}, 'Copiază linkurile (' + g.linkuri.length + ')')),
+      h('button', {class: 'sec', onclick: e => copiaza(urls, e.target)}, 'Copiază linkurile (' + g.linkuri.length + ')'),
+      LIVE && h('button', {class: 'sec', title: 'Site-ul dispare din „De trimis” și nu mai primești mesaje de trimis pentru el. Îl poți readuce din „Ascunse”.',
+        onclick: e => { if (confirm('Pe ' + g.domeniu + ' nu e nimic cu tine (sau n-ai găsit nimic)?\nSite-ul dispare din listă și nu mai trebuie să trimiți nimic. Îl poți readuce oricând din „Ascunse”.'))
+          act({tip: 'ignora', domeniu: g.domeniu, valoare: true}, e.target); }}, '✗ Nu e cu mine / n-am găsit nimic')),
     h('div', {class: 'canale'}, g.canale.map(k => canal(g, k))),
     g.emailuri.length > 0 && h('div', {class: 'em'}, h('b', {}, '📧 Din email: '), h('ul', {}, g.emailuri.map(emLi))),
     det('l-' + g.domeniu, 'Linkurile (' + g.linkuri.length + ')',
@@ -2510,6 +2528,7 @@ function inboxSect() {
           : tip && h('button', {onclick: () => arataEmail('Răspuns pentru ' + x.cine, x.cine && x.cine.includes('@') ? [x.cine] : [], tip, g, {subiect: x.subiect.replace(/^((re|fwd?|aw)\s*:\s*)+/i, '')})}, '📋 Răspunsul gata'),
           x.canal !== 'manual' && ext(gm, 'Deschide în Gmail ↗'),
           LIVE && h('button', {class: 'sec', onclick: e => act({tip: 'email_rezolvat', cheie: x.cheie}, e.target)}, 'Rezolvat ✓'),
+          LIVE && !x.manual_id && h('button', {class: 'mic sec', title: 'Mesajul dispare din listă', onclick: e => act({tip: 'email_rezolvat', cheie: x.cheie}, e.target)}, '🗑 Nu e despre ștergere'),
           LIVE && x.manual_id && h('button', {class: 'mic sec', onclick: e => act({tip: 'mesaj_sterge', id: x.manual_id}, e.target)}, 'Șterge')),
         h('div', {class: 'setg', style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px'},
           h('b', {}, 'Alt răspuns:'), selR),
