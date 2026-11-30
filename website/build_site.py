@@ -193,8 +193,8 @@ def wl_form(form, label, button, extra=""):
 def join_html():
     """După quiz: la lansare (LINKS["BUY"] completat) butonul de cumpărare; până atunci, formularul de waitlist."""
     if LINKS.get("BUY"):
-        return ('<div class="row-btns"><a class="btn" id="r-join" href="%s">Start Level Up · $10/month</a></div>'
-                '<p class="small muted" style="margin:8px 0 0">Founding price for the first 50 members, kept for as long as you stay. Cancel anytime. '
+        return ('<div class="row-btns"><a class="btn" id="r-join" href="%s">Start Level Up · $15/month</a></div>'
+                '<p class="small muted" style="margin:8px 0 0">Cancel anytime. '
                 'After you join, you open your program on kristinemaia.com and build this plan in one minute.</p>') % LINKS["BUY"]
     hidden = ''.join('<input type="hidden" name="%s">' % n for n in ("plan", "level", "where", "days", "note"))
     return wl_form("waitlist", "Join the waitlist: I'll email you when it opens (founding price for the first 50).",
@@ -415,14 +415,14 @@ home = """
     <div class="more-grid">
       <article class="offer" id="program-home">
         <h3>Level Up: your custom program</h3>
-        <p class="price">$10/month<small>founding price for the first 50 members</small></p>
+        <p class="price">$15/month<small>cancel anytime</small></p>
         <p>Answer a 2-minute quiz and get a plan built around how much you sit: less stiff, stronger or leaner, at home or at the gym. Follow-along videos with me, 10 to 40 minutes.</p>
         <p class="fine">General exercise and education. Not medical advice.</p>
         <a class="btn" href="training.html">Take the quiz</a>
       </article>
       <div class="soon">
         <p class="kicker">Now open</p>
-        <p><strong>Level Up</strong>, my training program, is open: $10/month for the first 50 members. Take the quiz, see your plan, then join.</p>
+        <p><strong>Level Up</strong>, my training program, is open: $15/month, cancel anytime. Take the quiz, see your plan, then join.</p>
         <p class="mt-s">Also coming: <strong>1:1 coaching</strong> for a small group: training and nutrition coaching built around your week, with feedback on your form.</p>
         <p class="all"><a href="{BUY}">Join Level Up</a> · <a href="shop.html#coaching">Coaching waitlist</a> · <a href="shop.html">See the shop</a></p>
       </div>
@@ -691,7 +691,7 @@ training = """
 </section>
 
 <section class="wrap block" aria-labelledby="club-title">
-  <div class="block-head"><p class="kicker">Now open · founding price</p><h2 id="club-title">What makes it custom</h2></div>
+  <div class="block-head"><p class="kicker">Now open</p><h2 id="club-title">What makes it custom</h2></div>
   <ul class="steps">
     <li><b>Your goal:</b> no stiffness, stronger, leaner, or feeling better at your desk.</li>
     <li><b>Your focus:</b> whole body, legs and glutes, upper body and back, or core and posture.</li>
@@ -999,7 +999,7 @@ shop = """
 page(
     "shop.html",
     "Shop · Kristine Maia",
-    "Level Up, my training program ($10/month founding price), and 1:1 coaching with training and nutrition (waitlist), plus discount codes for gear I use.",
+    "Level Up, my training program ($15/month), and 1:1 coaching with training and nutrition (waitlist), plus discount codes for gear I use.",
     shop,
 )
 

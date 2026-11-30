@@ -3,7 +3,7 @@
 
 HEAD = {
     "home": ("New · now open", "Level Up your body, <em>step by step</em>"),
-    "shop": ("Now open · founding price", "Level Up: your custom program"),
+    "shop": ("Now open", "Level Up: your custom program"),
     "training": ("What you get", "Inside <em>Level Up</em>"),
 }
 
@@ -11,15 +11,15 @@ HEAD = {
 def lu_showcase(kind):
     kicker, title = HEAD[kind]
     if kind == "shop":
-        price = '<p class="lu-price">$10<small>/month · founding price for the first 50 members · cancel anytime</small></p>'
+        price = '<p class="lu-price">$15<small>/month · cancel anytime</small></p>'
         btns = '<a class="btn" href="{BUY}">Join Level Up</a> <a class="btn alt" href="training.html#quiz">Take the 2-minute quiz first</a>'
         note = '<p class="small muted">Payment and your account are on Payhip; your workouts open on this site.</p>'
     elif kind == "home":
-        price = '<p class="lu-price lu-soft">Founding spots for the first 50 members</p>'
+        price = '<p class="lu-price lu-soft">$15/month · cancel anytime</p>'
         btns = '<a class="btn" href="training.html#quiz">Take the 2-minute quiz</a> <a class="btn alt" href="training.html#inside">See what\'s inside</a>'
         note = ''
     else:
-        price = '<p class="lu-price lu-soft">Founding spots for the first 50 members</p>'
+        price = '<p class="lu-price lu-soft">$15/month · cancel anytime</p>'
         btns = '<a class="btn" href="#quiz">Build my plan</a>'
         note = ''
     sid = "inside" if kind == "training" else "level-up"
