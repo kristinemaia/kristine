@@ -12,7 +12,7 @@ _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, 
 |---|---|---|---|---|
 | **Lun 30** | emailurile (Gmail → aplicație) | cardio 30 min (dacă se poate) | 🖤 ultima zi Black Friday: story „LAST DAY” dimineața + seara; G3/P3 18:00 | ✈️ drumul înapoi (dacă e azi) · facturile la contabilă |
 | **Mar 1** | ✅ (mutat pe miercuri) | antrenament | ✅ reel-uri filmate și editate | 🇷🇴 zi liberă în RO |
-| **Mie 2** | **emailurile de azi (n-ai apucat marți)**: camwhores, KoDDoS (of.celebexposed), Bing · contestațiile Google | cardio | R5 „Why I built this” 17:00 · stream · **Payhip $15 + site-ul pe Netlify** | 💳 **cardul** + plățile rămase · 🧾 contabila: Digi, curent, buletinul lui tata |
+| **Mie 2** | **emailurile de azi (n-ai apucat marți)**: camwhores, KoDDoS (of.celebexposed), Bing · contestațiile Google | cardio | R5 „Why I built this” 17:00 · stream · **Payhip $15 + site-ul pe Netlify** | 💳 **cardul** + plățile rămase · 🧾 contabila (telefon): Digi, curent, buletinul lui tata, **suma pe 2024** + dovezile |
 | **Joi 3** | sesiunea zilnică + reveniri (7 zile) | antrenament | reel „5 ani pescetariană” · stream | Trendyol: înscrierea |
 | **Vin 4** | sesiunea zilnică | cardio | R6 „Train with me” 18:00 · stream | |
 | **Sâm 5** | căutarea săptămânală (aplicația → 🔎) | antrenament | pauză de postări, doar story-uri | |
