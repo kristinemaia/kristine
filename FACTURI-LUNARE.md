@@ -35,6 +35,12 @@ _Actualizat 17 noiembrie 2026. Bifezi când plătești. Fără numere de cont sa
   - încasările din Payhip (raportul lunar al vânzărilor Level Up) și plățile de la branduri
 - [ ] Întrebi contabila dacă vrea **acces direct în Oblio** (Setări → Utilizatori → o inviți), ca să nu mai trimiți lunar
 
+## De acum (1 dec 2026): cheltuielile puse pe firmă
+- [ ] **Digi** (internet + telefon) și **energia electrică**: factura lunară merge la contabilă, pe firmă
+- [ ] tot ce folosești pentru firmă (echipament de filmare, abonamente pentru stream, programe, haine și recuzită pentru conținut): factură pe firmă (cu CUI-ul KRISTINE MAIA CONCEPT SRL) și o trimiți contabilei
+- [ ] **întrebi contabila** cât din Digi și din curent se poate pune pe firmă (de obicei o parte, nu toată factura, dacă e și locuința ta)
+- [ ] **copia buletinului lui tata** la contabilă (o trimiți direct ei, nu o salvăm aici)
+
 ## De încasat de la chiriaș
 **Noiembrie: primit pe 10 nov ✅** chiria + **600 lei**, din care:
 - **180 lei** întreținerea blocului
