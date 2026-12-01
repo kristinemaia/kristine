@@ -1,6 +1,6 @@
 # Planul de mâncare personalizat (propus 1 dec 2026)
 
-_Decizia Kristinei (1 dec): produs **separat, cu alt preț**, care se poate **adăuga la Level Up pentru un preț mic**, și **inclus în coaching-ul 1:1**. **Dieta e pe 30 de zile**, iar quiz-ul întreabă și de **mâncărurile preferate**._
+_Decizia Kristinei (1 dec; prețurile $29 / $19 confirmate): produs **separat, cu alt preț**, care se poate **adăuga la Level Up pentru un preț mic**, și **inclus în coaching-ul 1:1**. **Dieta e pe 30 de zile**, iar quiz-ul întreabă și de **mâncărurile preferate**._
 
 ## Cum se cheamă și cum se vinde
 **Nume de lucru:** **Level Up Kitchen** (sau „Fuel”, „Kitchen by Kristine”; alegi tu).

@@ -11,15 +11,15 @@ HEAD = {
 def lu_showcase(kind):
     kicker, title = HEAD[kind]
     if kind == "shop":
-        price = '<p class="lu-price">$15<small>/month · cancel anytime</small></p>'
+        price = '<p class="lu-price">$15<small>/month</small></p>'
         btns = '<a class="btn" href="{BUY}">Join Level Up</a> <a class="btn alt" href="training.html#quiz">Take the 2-minute quiz first</a>'
         note = '<p class="small muted">Payment and your account are on Payhip; your workouts open on this site.</p>'
     elif kind == "home":
-        price = '<p class="lu-price lu-soft">$15/month · cancel anytime</p>'
+        price = '<p class="lu-price lu-soft">$15/month</p>'
         btns = '<a class="btn" href="training.html#quiz">Take the 2-minute quiz</a> <a class="btn alt" href="training.html#inside">See what\'s inside</a>'
         note = ''
     else:
-        price = '<p class="lu-price lu-soft">$15/month · cancel anytime</p>'
+        price = '<p class="lu-price lu-soft">$15/month</p>'
         btns = '<a class="btn" href="#quiz">Build my plan</a>'
         note = ''
     sid = "inside" if kind == "training" else "level-up"

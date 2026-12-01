@@ -194,7 +194,7 @@ def join_html():
     """După quiz: la lansare (LINKS["BUY"] completat) butonul de cumpărare; până atunci, formularul de waitlist."""
     if LINKS.get("BUY"):
         return ('<div class="row-btns"><a class="btn" id="r-join" href="%s">Start Level Up · $15/month</a></div>'
-                '<p class="small muted" style="margin:8px 0 0">Cancel anytime. '
+                '<p class="small muted" style="margin:8px 0 0">'
                 'After you join, you open your program on kristinemaia.com and build this plan in one minute.</p>') % LINKS["BUY"]
     hidden = ''.join('<input type="hidden" name="%s">' % n for n in ("plan", "level", "where", "days", "note"))
     return wl_form("waitlist", "Join the waitlist: I'll email you when it opens (founding price for the first 50).",
@@ -346,7 +346,7 @@ home = """
       <h1 id="hx-title">Your plan, built for <em>you</em>, in 2 minutes.</h1>
       <p class="lead">Answer a few questions and get your week: gym or home, 10 to 40 minutes, every exercise on video, step by step on your phone.</p>
       <div class="hx-btns"><a class="btn" href="training.html#quiz">Build my plan →</a> <a class="btn alt" href="training.html#inside">See what's inside</a></div>
-      <ul class="hx-chips"><li>🎥 every exercise filmed by me</li><li>🌍 6 languages</li><li>$15/month · cancel anytime</li></ul>
+      <ul class="hx-chips"><li>🎥 every exercise filmed by me</li><li>🌍 6 languages</li><li>$15/month</li></ul>
     </div>
     <div class="hx-media">
       <img class="hx-photo" src="assets/training-lunge.jpg" alt="Kristine training with dumbbells" width="900" height="1125">
@@ -433,14 +433,14 @@ home = """
     <div class="more-grid">
       <article class="offer" id="program-home">
         <h3>Level Up: your custom program</h3>
-        <p class="price">$15/month<small>cancel anytime</small></p>
+        <p class="price">$15/month</p>
         <p>Answer a 2-minute quiz and get a plan built around how much you sit: less stiff, stronger or leaner, at home or at the gym. Follow-along videos with me, 10 to 40 minutes.</p>
         <p class="fine">General exercise and education. Not medical advice.</p>
         <a class="btn" href="training.html">Take the quiz</a>
       </article>
       <div class="soon">
         <p class="kicker">Now open</p>
-        <p><strong>Level Up</strong>, my training program, is open: $15/month, cancel anytime. Take the quiz, see your plan, then join.</p>
+        <p><strong>Level Up</strong>, my training program, is open: $15/month. Take the quiz, see your plan, then join.</p>
         <p class="mt-s">Also coming: <strong>1:1 coaching</strong> for a small group: training and nutrition coaching built around your week, with feedback on your form.</p>
         <p class="all"><a href="{BUY}">Join Level Up</a> · <a href="shop.html#coaching">Coaching waitlist</a> · <a href="shop.html">See the shop</a></p>
       </div>
