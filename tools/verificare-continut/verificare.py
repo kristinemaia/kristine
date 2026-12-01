@@ -414,7 +414,7 @@ def incarca():
 
 
 JURNAL = os.path.join(HERE, 'bife-jurnal.txt')
-TIPURI_JURNAL = ('trimis', 'manual', 'ignora', 'adult', 'nota_site', 'email_rezolvat')
+TIPURI_JURNAL = ('site_sters', 'trimis', 'manual', 'ignora', 'adult', 'nota_site', 'email_rezolvat')
 
 
 def scrie_jurnal(a):
@@ -511,6 +511,8 @@ def actualizeaza(e, st, motiv, cand, adult=None):
     elif adult is False:
         e.setdefault('adult', False)
     prev = e['istoric'][-1]['stare'] if e['istoric'] else None
+    if st == ONLINE and str((e.get('manual') or {}).get('motiv', '')).startswith('din email'):
+        e.pop('manual', None)   # emailul spunea „șters”, dar pagina e tot online
     if st != prev:
         e['istoric'].append({'data': cand, 'stare': st, 'motiv': motiv})
         if st in (ONLINE, STERS):
@@ -882,6 +884,13 @@ def cauta(stare, idx, cand, fortat=False):
     for url, titlu, text, motor in rez:
         if not (relevant_poza(url) if motor == 'Google Lens' else relevant(url, titlu, text)):
             continue
+        dom = domeniu(url)
+        si = stare['site'].get(dom, {})
+        if si.get('ignorat') or si.get('rezolvat'):
+            continue   # l-ai marcat „nu e cu mine” sau „rezolvat”: nu-l mai aduc înapoi
+        adult = bool(scor_adult(urllib.parse.unquote(url) + ' ' + titlu + ' ' + text) or in_baza(gazda(url)))
+        if motor != 'Google Lens' and not adult and dom not in stiute:
+            continue   # site nou fără conținut adult (pagini obișnuite cu numele tău): nu-l adaug
         e, nou = adauga(stare, idx, url, motor, cand)
         e.setdefault('in_cautare', {})[motor] = cand[:10]
         if scor_adult(urllib.parse.unquote(url) + ' ' + titlu + ' ' + text) or in_baza(gazda(url)):
@@ -1298,6 +1307,11 @@ def potriveste_emailuri(stare, mesaje):
                 continue
             vechi.add(k)
             noi += tip in ('raspuns', 'confirmare')
+            if tip != 'trimis' and STERS_RE.search(m['text'] + ' ' + m['subiect']) and canal in ('site', 'gazda', 'altul'):
+                for u, e in lst:
+                    if categorie(e) == 'activ' and (u in urls or not urls):
+                        e['manual'] = {'stare': STERS, 'data': m['data'], 'motiv': 'din email: ' + m['subiect'][:80]}
+                        recalculeaza(e, m['data'])
             evenim.append({'data': m['data'], 'tip': tip, 'canal': canal, 'cine': cine, 'subiect': m['subiect'],
                            'sters': tip != 'trimis' and bool(STERS_RE.search(m['text'] + ' ' + m['subiect'])),
                            'text': '' if tip == 'trimis' else m['text'][:8000], 'mid': m.get('mid', '')})
@@ -1550,7 +1564,8 @@ def vedere(stare, interactiv=False, token=''):
             'site_trimis': min(((e.get('trimis') or {}).get('site') for e in es if (e.get('trimis') or {}).get('site')), default=None),
             'manual_adult': si.get('adult'), 'stiu': si.get('stiu'), 'rezolvat': si.get('rezolvat'),
             'emailuri': [{**x, 'zi': scurt(x['data']), 'nou': zile_de_la(x['data']) < ZILE_NOU}
-                         for x in reversed((si.get('emailuri') or [])[-6:])],
+                         for x in reversed([y for y in (si.get('emailuri') or [])
+                                            if y['tip'] == 'trimis' or e_relevant(y['subiect'], y.get('text', ''))][-6:])],
             'nou': all(e['sursa'] not in SURSE_TALE for e in es) and bool(gasit) and zile_de_la(gasit) < ZILE_NOU,
             'linkuri': [{'url': u, 'ef': efectiv(e), 'motiv': e['motiv'], 'sursa': e['sursa'], 'gasit': scurt(e.get('gasit')),
                          'nou': e_nou(e), 'manual': bool(e.get('manual')), 'cautare': in_cautare_text(e),
@@ -1660,6 +1675,16 @@ def aplica(stare, a):
             s.pop('adult', None)
         else:
             s['adult'] = bool(a['valoare'])
+    elif tip == 'site_sters':   # „✅ S-a rezolvat”: tot site-ul trece la șterse
+        dom = a.get('domeniu')
+        stare['site'].setdefault(dom, {})['rezolvat'] = bool(a.get('valoare', True))
+        for url, e in stare['linkuri'].items():
+            if domeniu(url) == dom:
+                if a.get('valoare', True):
+                    e['manual'] = {'stare': STERS, 'data': cand, 'motiv': a.get('motiv') or 'marcat de tine'}
+                elif (e.get('manual') or {}).get('stare') == STERS:
+                    e.pop('manual', None)
+                recalculeaza(e, cand)
     elif tip == 'nota_site':
         si = stare['site'].setdefault(a['domeniu'], {})
         for k in ('stiu', 'rezolvat'):
@@ -2276,7 +2301,10 @@ function card(g) {
       h('button', {class: 'sec', onclick: e => copiaza(urls, e.target)}, 'Copiază linkurile (' + g.linkuri.length + ')'),
       LIVE && h('button', {class: 'sec', title: 'Site-ul dispare din „De trimis” și nu mai primești mesaje de trimis pentru el. Îl poți readuce din „Ascunse”.',
         onclick: e => { if (confirm('Pe ' + g.domeniu + ' nu e nimic cu tine (sau n-ai găsit nimic)?\nSite-ul dispare din listă și nu mai trebuie să trimiți nimic. Îl poți readuce oricând din „Ascunse”.'))
-          act({tip: 'ignora', domeniu: g.domeniu, valoare: true}, e.target); }}, '✗ Nu e cu mine / n-am găsit nimic')),
+          act({tip: 'ignora', domeniu: g.domeniu, valoare: true}, e.target); }}, '✗ Nu e cu mine / n-am găsit nimic'),
+      LIVE && h('button', {class: 'sec', title: 'Tot site-ul trece la „Șterse”. Dacă verificarea găsește linkuri tot online, le readuce.',
+        onclick: e => { if (confirm('S-a rezolvat ' + g.domeniu + ' (au șters tot)?'))
+          act({tip: 'site_sters', domeniu: g.domeniu, valoare: true}, e.target); }}, '✅ S-a rezolvat')),
     h('div', {class: 'canale'}, g.canale.map(k => canal(g, k))),
     g.emailuri.length > 0 && h('div', {class: 'em'}, h('b', {}, '📧 Din email: '), h('ul', {}, g.emailuri.map(emLi))),
     det('l-' + g.domeniu, 'Linkurile (' + g.linkuri.length + ')',
@@ -2529,7 +2557,9 @@ function inboxSect() {
           x.canal !== 'manual' && ext(gm, 'Deschide în Gmail ↗'),
           LIVE && h('button', {class: 'sec', onclick: e => act({tip: 'email_rezolvat', cheie: x.cheie}, e.target)}, 'Rezolvat ✓'),
           LIVE && !x.manual_id && h('button', {class: 'mic sec', title: 'Mesajul dispare din listă', onclick: e => act({tip: 'email_rezolvat', cheie: x.cheie}, e.target)}, '🗑 Nu e despre ștergere'),
-          LIVE && x.manual_id && h('button', {class: 'mic sec', onclick: e => act({tip: 'mesaj_sterge', id: x.manual_id}, e.target)}, 'Șterge')),
+          LIVE && x.manual_id && h('button', {class: 'mic sec', onclick: e => act({tip: 'mesaj_sterge', id: x.manual_id}, e.target)}, 'Șterge'),
+          LIVE && x.domeniu && !/adăugat de tine/.test(x.domeniu) && h('button', {class: 'mic sec', onclick: e => {
+            if (confirm('S-a rezolvat ' + x.domeniu + ' (au șters tot)?')) act({tip: 'site_sters', domeniu: x.domeniu, valoare: true}, e.target).then(() => act({tip: 'email_rezolvat', cheie: x.cheie})); }}, '✅ Site-ul a șters')),
         h('div', {class: 'setg', style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px'},
           h('b', {}, 'Alt răspuns:'), selR),
         h('div', {class: 'setg', style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px'}, cer,
