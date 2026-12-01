@@ -234,6 +234,20 @@ TEXTE = {
                        '4. I have a good-faith belief that the use of the material in the manner complained of is not authorized by the copyright owner, its agent or the law.\n\n'
                        '5. The information in this notification is accurate, and under penalty of perjury, I am the owner of the exclusive rights that are allegedly infringed.\n\n'
                        'Signature: {nume}\nDate: {azi}'),
+    'r_interes_public': ('Re: {subiect}',
+                         'Bună ziua,\n\nVă mulțumesc pentru eliminarea adreselor deja aprobate. Vă rog să reanalizați decizia pentru '
+                         'adresele de mai jos, despre care spuneți că ar exista un interes public legat de viața mea profesională:\n{linkuri}\n\n'
+                         '1. Paginile conțin imagini intime cu mine, publicate de terți fără acordul meu. Sunt date despre viața mea sexuală '
+                         '(articolul 9 GDPR), care se bucură de cea mai puternică protecție. Nu există un interes public legitim în '
+                         'imaginile intime ale unei persoane.\n\n'
+                         '2. Activitatea mea profesională de acum este fitness, mobilitate și gaming, sub numele de scenă Kristine Maia '
+                         '(https://www.twitch.tv/kristinemaia, https://www.instagram.com/kristinemaia11/). Conținutul de pe aceste pagini '
+                         'nu are legătură cu ea și nu informează pe nimeni despre serviciile mele.\n\n'
+                         '3. Am închis toate conturile vechi pe care le-am avut pe platformele de acest fel. Nu mai ofer și nu mai vând acest '
+                         'conținut nicăieri. Paginile de mai sus îl publică fără drept și câștigă bani din el împotriva voinței mele.\n\n'
+                         '4. Publicarea mă afectează grav: sunt recunoscută și hărțuită, iar asta îmi pune în pericol munca de acum și siguranța.\n\n'
+                         'Vă rog să eliminați aceste adrese din rezultatele căutării pentru numele meu, conform articolului 17 GDPR. '
+                         '„Kristine Maia” este numele meu de scenă; numele meu legal este {nume}.\n\nCu mulțumiri,\n{nume}'),
     'r_revin': ('Re: {subiect}',
                 'Hello,\n\nThank you for your reply. The content is still online at the links below. Please remove it, including '
                 'all copies, and confirm by email.\n\n{linkuri}\n\nI am the person shown, it was published without my consent, '
@@ -2460,6 +2474,8 @@ function raspunsPotrivit(x) {
   }
   if (/53-фз|state language|russian language|apostil|рег\.ру|reg\.ru/.test(t))
     return ['r_rusa', 'Cer plângerea în rusă și acte legalizate (procedura lor pentru firme). Le răspunzi o singură dată cu textul de mai jos, în rusă; dacă refuză iar, site-ul rămâne pe drumul Google + Bing.'];
+  if (/interes public substan|substantial public interest|professional life|viața dvs\. profesional/.test(t))
+    return ['r_interes_public', 'Google a refuzat câteva linkuri pe motiv de „interes public legat de viața ta profesională”. Le ceri reanalizarea cu textul de mai jos (în română), cu linkurile refuzate. Dacă refuză iar, plângere la ANSPDCP cu numărul lor de referință.'];
   if (/nu se potrive[șs]te cu numele|al cui este numele|pseudonim|does not (seem to )?match (your|the) name|whose name|name.{0,40}(belongs|pseudonym|alias)/.test(t))
     return [/[ăâîșț]|bună ziua|numele/.test(t) ? 'r_pseudonim' : 'r_pseudonim_en',
             'Te întreabă al cui e numele „Kristine Maia”. Le răspunzi că e numele tău de scenă, cu numele legal și profilurile oficiale. Linkurile sunt luate din mesajul lor.'];
@@ -2486,6 +2502,7 @@ const RASPUNSURI = [
   ['r_escaladez', 'Refuză → nu accept, anunț plângerile (GDPR, poliție)'],
   ['r_identitate', 'Cer dovada identității → ofer buletinul cu cifrele acoperite'],
   ['r_rusa', 'Cer plângerea în rusă (reg.ru etc.)'],
+  ['r_interes_public', 'Google: refuzat pe „interes public / viața profesională” → cer reanalizarea'],
   ['r_apel_bani', 'Google: refuzat „used to make money” → textul pentru contestație'],
   ['r_pseudonim', 'Întreabă al cui e numele → e numele meu de scenă (română)'],
   ['r_pseudonim_en', 'Întreabă al cui e numele → e numele meu de scenă (engleză)'],

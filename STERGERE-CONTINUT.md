@@ -179,6 +179,7 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 26 nov | leakgallery | 5 | Take It Down | ✅ **șters** (confirmat de LeakGallery) | |
 | 25 nov | Bing, încă 8 rapoarte | | Microsoft | ✅ 2 aprobate (SIR25375136, SIR25375027) · ⚠️ 6 cer detalii (SIR25374624, 25374717, 25374840, 25374842, 25374953, 25375249) | de retrimis cu linkul exact + captura + numărul SIR |
 | 25 nov | babesgowild, fapachi | | adresa site-ului | ⚠️ emailul nu ajunge | prin hosting / Cloudflare |
+| 1 dec | Google GDPR (ref. 3-8838000041955) | 10 | dreptul de a fi uitat | ✅ scoase din căutări (UE): fapeza, wildskirts (poza), kemono · ⚪ reddit r/…: Google nu le mai arată · ❌ refuzate „interes public / viața profesională”: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen | cerem reanalizarea (răspuns în același fir); apoi ANSPDCP cu numărul de referință |
 | 29 nov | camwhores.tv | 1+ | DMCA complet (ce au cerut ei: linkuri directe, plain text) | 📨 trimis | promit 24–48 h → verificăm marți 1 dec, în incognito |
 | 27 nov | xpics.me | 2 | Google NCII (Form 2-1064000042031) | ❌ refuzat: „used to make money” | contestație cu același text ca la celebexposed, după închiderea conturilor |
 | 26 nov | celebexposed | 2 | Google NCII | ❌ refuzat: „used to make money” | contestație după închiderea conturilor (vin 27) + formularul UE „dreptul de a fi uitat”; copyright deja în Report 9-2227000041887 |
