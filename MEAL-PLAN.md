@@ -1,14 +1,14 @@
 # Planul de mâncare personalizat (propus 1 dec 2026)
 
-_Decizia Kristinei: produs **separat**, care se poate **adăuga la Level Up pentru un preț mic**, și **inclus în coaching-ul 1:1**._
+_Decizia Kristinei (1 dec): produs **separat, cu alt preț**, care se poate **adăuga la Level Up pentru un preț mic**, și **inclus în coaching-ul 1:1**. **Dieta e pe 30 de zile**, iar quiz-ul întreabă și de **mâncărurile preferate**._
 
 ## Cum se cheamă și cum se vinde
 **Nume de lucru:** **Level Up Kitchen** (sau „Fuel”, „Kitchen by Kristine”; alegi tu).
 
 | Varianta | Ce primește omul | Preț propus | În Payhip |
 |---|---|---|---|
-| **Kitchen singur** | planul de mâncare personalizat | **$9/lună** | abonament nou |
-| **Level Up + Kitchen** | antrenamentele + mâncarea | **$19/lună** (în loc de $15 + $9 = $24) | abonament nou; e „adaosul ieftin” (+$4) |
+| **Custom diet, 30 de zile** | planul de mâncare personalizat pe 30 de zile | **$29** (o dată, pentru 30 de zile; îl reînnoiește cine vrea) | produs digital separat |
+| **Pentru membrii Level Up** | același plan, mai ieftin | **$19** (cod de reducere doar pentru membri) | cod Payhip pe produsul de mai sus |
 | **Coaching 1:1** | tot + planul verificat și ajustat de tine | inclus în prețul coaching-ului | rămâne pe waitlist |
 
 Payhip nu are „adaos” la un abonament, de aceea varianta ieftină e un **pachet** (bundle) separat.
@@ -17,15 +17,16 @@ Payhip nu are „adaos” la un abonament, de aceea varianta ieftină e un **pac
 1. **Quiz-ul de mâncare** (2 minute), în cele 6 limbi (regula din CLAUDE.md):
    - ce mănânci: de toate · pescetarian · vegetarian · vegan
    - alergii / ce nu mănânci: lactoză, gluten, nuci, ouă, pește, carne de porc…
+   - **mâncărurile preferate** (alege din listă: paste, ovăz, ouă, pește, pui, orez, cartofi, salate, supe, deserturi, mâncare turcească / românească…) și ce **nu-i place deloc** → meniul pune mai des ce-i place
    - câte mese pe zi (3–5) și cât timp ai să gătești (10 / 20 / 30+ minute)
    - ținta (o ia din quiz-ul Level Up, dacă îl are): mai puternic · mai slab · mai multă energie
    - **siguranță:** sarcină, alăptare, diabet, boli de rinichi, tulburări de alimentație → **nu primește ținte de calorii**, doar mese echilibrate și mesajul „vorbește cu medicul sau cu un dietetician”
 2. **Ținta zilnică:** calorii și proteine, calculate din vârstă, înălțime, greutate și cât se mișcă (ca ghid general, nu prescripție).
-3. **Meniul pe 7 zile**, din **rețetele tale**, potrivit pe calorii și proteine, cu:
-   - **lista de cumpărături** pentru toată săptămâna
+3. **Meniul pe 30 de zile** (4 săptămâni + 2 zile, fără să se repete aceeași masă două zile la rând), din **rețetele tale**, potrivit pe calorii și proteine, cu:
+   - **lista de cumpărături** pe fiecare săptămână
    - **înlocuiri** („nu-mi place” → altă rețetă cu aceleași proteine)
    - rețetele pas cu pas, cu poza ta
-4. **În fiecare săptămână** meniu nou; după 4 săptămâni, ținta se reajustează după cum s-a simțit.
+4. **La sfârșitul celor 30 de zile:** 3 întrebări (cum s-a simțit, greutatea, energia) → ținta se reajustează pentru următoarele 30 de zile, dacă reînnoiește.
 
 ## Ce îmi trebuie de la tine
 - **Rețetele** (ținta: ~40 pentru început: 10 mic-dejunuri, 10 prânzuri, 10 cine, 10 gustări). Pentru fiecare: numele, ingredientele cu cantități (grame / linguri), pașii pe scurt, o poză. Avem deja: ovăz cu banană, paste cu ton, pește la cuptor cu legume, overnight tiramisu oats, brownie cu curmale, salata de ton cu fasole roșie, gustările de pe stream. Restul le poți dicta sau trimite din telefon, eu le scriu și calculez caloriile și proteinele.
