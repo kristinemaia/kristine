@@ -245,7 +245,7 @@ TEXTE = {
                          'nu are legătură cu ea și nu informează pe nimeni despre serviciile mele.\n\n'
                          '3. Am închis toate conturile vechi pe care le-am avut pe platformele de acest fel. Nu mai ofer și nu mai vând acest '
                          'conținut nicăieri. Paginile de mai sus îl publică fără drept și câștigă bani din el împotriva voinței mele.\n\n'
-                         '4. Publicarea mă afectează grav: sunt recunoscută și hărțuită, iar asta îmi pune în pericol munca de acum și siguranța.\n\n'
+                         '4. Publicarea mă afectează grav: oamenii mă recunosc după aceste imagini, iar asta îmi pune în pericol munca de acum și siguranța.\n\n'
                          'Vă rog să eliminați aceste adrese din rezultatele căutării pentru numele meu, conform articolului 17 GDPR. '
                          '„Kristine Maia” este numele meu de scenă; numele meu legal este {nume}.\n\nCu mulțumiri,\n{nume}'),
     'r_revin': ('Re: {subiect}',
