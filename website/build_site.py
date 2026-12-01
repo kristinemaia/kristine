@@ -338,12 +338,30 @@ WEEK_HOME = """
 #    Link care pornește sliderul de la 10 ore: index.html#10h
 # =====================================================================
 home = """
+<!-- 0. Banda mare de sus: te trimite la quiz (1 dec 2026) -->
+<section class="hx" aria-labelledby="hx-title">
+  <div class="wrap hx-grid">
+    <div>
+      <p class="kicker">Level Up · my training program</p>
+      <h1 id="hx-title">Your plan, built for <em>you</em>, in 2 minutes.</h1>
+      <p class="lead">Answer a few questions and get your week: gym or home, 10 to 40 minutes, every exercise on video, step by step on your phone.</p>
+      <div class="hx-btns"><a class="btn" href="training.html#quiz">Build my plan →</a> <a class="btn alt" href="training.html#inside">See what's inside</a></div>
+      <ul class="hx-chips"><li>🎮 Twitch Partner · 72K</li><li>🎥 every exercise filmed by me</li><li>🌍 6 languages</li><li>$15/month · cancel anytime</li></ul>
+    </div>
+    <div class="hx-media">
+      <img class="hx-photo" src="assets/training-lunge.jpg" alt="Kristine training with dumbbells" width="900" height="1125">
+      <img class="hx-phone" src="assets/level-up-timer.jpg" alt="The program on a phone: an exercise with its timer" width="390" height="844" loading="lazy">
+      <span class="hx-badge">2-min quiz ✨</span>
+    </div>
+  </div>
+</section>
+
 <!-- 1. Contorul: câte ore ai stat azi? -->
 <section class="hero" aria-labelledby="q-title">
   <div class="wrap hero-grid">
     <div class="q">
       <p class="kicker">A 60-second check-in</p>
-      <h1 id="q-title">How many hours did you <em>sit</em> today?</h1>
+      <h2 id="q-title">How many hours did you <em>sit</em> today?</h2>
       <p class="hint">Drag the slider. I'll be honest back.</p>
     </div>
 
