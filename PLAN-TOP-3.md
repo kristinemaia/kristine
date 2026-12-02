@@ -124,6 +124,8 @@ _În Turcia multe site-uri adult sunt blocate; din România se deschid fără VP
 - tot ce nu ajută direct la una din cele 3 de mai sus
 
 ## Proiecte pentru ianuarie (după ce ștergerea e aproape gata)
+**🐶 Merch cu Jimmy:** hanorace și tricouri cu Jimmy, prin Fourthwall (fără stoc, legat de Twitch). Pașii în `MERCH.md`.
+
 **KM Artflow: arta (body painting, face painting, pictură pe pereți) în Istanbul**
 - un site simplu de o pagină (portofoliu + prețuri orientative + „Book me” pe WhatsApp/email), în stilul kristinemaia.com
 - clienții din Istanbul: cafenele și restaurante (pictură pe pereți), petreceri pentru copii și evenimente (face painting), nunți și sesiuni foto (body painting artistic), firme de evenimente; platforma turcească **Armut.com** pentru servicii
