@@ -179,6 +179,10 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 26 nov | leakgallery | 5 | Take It Down | ✅ **șters** (confirmat de LeakGallery) | |
 | 25 nov | Bing, încă 8 rapoarte | | Microsoft | ✅ 2 aprobate (SIR25375136, SIR25375027) · ⚠️ 6 cer detalii (SIR25374624, 25374717, 25374840, 25374842, 25374953, 25375249) | de retrimis cu linkul exact + captura + numărul SIR |
 | 25 nov | babesgowild, fapachi | | adresa site-ului | ⚠️ emailul nu ajunge | prin hosting / Cloudflare |
+| 2 dec | Google GDPR (ref. 3-8838000041955), reanalizarea | 3 | răspunsul în același fir | ✅ **aprobate**: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen → scoase din căutările din UE · poza wildskirts: deja scoasă (dacă o mai vezi, trimiți linkul exact din rezultate) | |
+| 1 dec | shemaleleaks (registrar Internet.bs) | 2 | email | ⚠️ adresa nu mai e citită | formularul abuse.cleandns.space/keysystems |
+| 1 dec | thothub.to (registrar Namecheap) | 2 | Take It Down | 📨 primit (NC-TQW-3918) | |
+| 1 dec | leaked.fans, celebexposed (hosting KoDDoS) | | hosting | 🎫 tichete 519640, 478991 | |
 | 1 dec | Google GDPR (ref. 3-8838000041955) | 10 | dreptul de a fi uitat | ✅ scoase din căutări (UE): fapeza, wildskirts (poza), kemono · ⚪ reddit r/…: Google nu le mai arată · ❌ refuzate „interes public / viața profesională”: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen | cerem reanalizarea (răspuns în același fir); apoi ANSPDCP cu numărul de referință |
 | 29 nov | camwhores.tv | 1+ | DMCA complet (ce au cerut ei: linkuri directe, plain text) | 📨 trimis | promit 24–48 h → verificăm marți 1 dec, în incognito |
 | 27 nov | xpics.me | 2 | Google NCII (Form 2-1064000042031) | ❌ refuzat: „used to make money” | contestație cu același text ca la celebexposed, după închiderea conturilor |
