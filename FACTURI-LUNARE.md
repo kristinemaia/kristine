@@ -9,7 +9,7 @@ _Actualizat 17 noiembrie 2026. Bifezi când plătești. Fără numere de cont sa
 | **Digi (RCS & RDS)**, telecomunicații | — | 154,27 lei (2 facturi: 123,00 + 31,27) | 30 nov | ✅ plătit (8 nov) |
 | **Engie** | apartamentul închiriat (îți dă chiriașul înapoi) | factura 92,24 lei, rest de plată 13,27 lei | 23 nov | ✅ plătit (8 nov) |
 | **PPC** | apartamentul închiriat (îți dă chiriașul înapoi) | — | — | ⏳ factura n-a venit încă |
-| **PE Furnizare** (PEenergie) | casa de la țară (studioul de filmare) | — | — | ⏳ de verificat: aplicația nu se conectează încă |
+| **PE Furnizare** (PEenergie), energia electrică | casa de la țară (studioul de filmare) | — | — | ✅ plătit (2 dec) · 🧾 factura merge la contabilă, pe firmă |
 | **Contabilitatea** (firma) | KRISTINE MAIA CONCEPT SRL | 500 lei (de obicei ~400 lei / lună; mai mult în lunile încărcate) | — | ✅ plătit (11 nov) |
 | **Impozitul pe venitul microîntreprinderii** (taxe firmă) | KRISTINE MAIA CONCEPT SRL | 274 lei | — | ✅ plătit (11 nov) |
 | **Payhip Videos**, găzduirea videourilor din Custom Program | firma | 5 $ / lună | lunar | ✅ activat (17 nov) · 🧾 factura din Payhip (Account → Billing) merge la contabilă |
@@ -19,9 +19,9 @@ _Actualizat 17 noiembrie 2026. Bifezi când plătești. Fără numere de cont sa
 - [x] Engie plătit
 - [ ] PPC: când vine factura, o plătești
 - [ ] **Factura de 208 lei venită la Vadim** (chiriașul, apartamentul), 26 nov: o plătești din cei 420 lei de utilități pe care ți i-a dat
-- [ ] **Factura de energie electrică**: de plătit
+- [x] **Factura de energie electrică**: plătită (2 dec)
 - [ ] **Digi** pe decembrie: de plătit când vine
-- [ ] PE Furnizare: intri în aplicație (sau pe site, din browser) și verifici factura
+- [x] PE Furnizare (energia electrică): plătit (2 dec)
 - [x] Contabilitatea: 500 lei (11 nov)
 - [x] Impozitul pe microîntreprindere: 274 lei (11 nov). Se plătește pe trimestru; data următoarei plăți ți-o spune contabila.
 
