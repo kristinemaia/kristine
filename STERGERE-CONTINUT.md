@@ -179,6 +179,7 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 26 nov | leakgallery | 5 | Take It Down | ✅ **șters** (confirmat de LeakGallery) | |
 | 25 nov | Bing, încă 8 rapoarte | | Microsoft | ✅ 2 aprobate (SIR25375136, SIR25375027) · ⚠️ 6 cer detalii (SIR25374624, 25374717, 25374840, 25374842, 25374953, 25375249) | de retrimis cu linkul exact + captura + numărul SIR |
 | 25 nov | babesgowild, fapachi | | adresa site-ului | ⚠️ emailul nu ajunge | prin hosting / Cloudflare |
+| 2 dec | honeyaffair | 1 | Take It Down (formularul site-ului) | ✅ **șters** („It is removed”, lucis.io) | emailurile către abuse@/contact@honeyaffair nu ajung, nu mai contează |
 | 2 dec | Google GDPR (ref. 3-8838000041955), reanalizarea | 3 | răspunsul în același fir | ✅ **aprobate**: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen → scoase din căutările din UE · poza wildskirts: deja scoasă (dacă o mai vezi, trimiți linkul exact din rezultate) | |
 | 1 dec | shemaleleaks (registrar Internet.bs) | 2 | email | ⚠️ adresa nu mai e citită | formularul abuse.cleandns.space/keysystems |
 | 1 dec | thothub.to (registrar Namecheap) | 2 | Take It Down | 📨 primit (NC-TQW-3918) | |
