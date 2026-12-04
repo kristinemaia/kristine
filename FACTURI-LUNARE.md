@@ -39,6 +39,7 @@ _Actualizat 17 noiembrie 2026. Bifezi când plătești. Fără numere de cont sa
 - [ ] **Digi** (internet + telefon) și **energia electrică**: factura lunară merge la contabilă, pe firmă
 - [ ] tot ce folosești pentru firmă (echipament de filmare, abonamente pentru stream, programe, haine și recuzită pentru conținut): factură pe firmă (cu CUI-ul KRISTINE MAIA CONCEPT SRL) și o trimiți contabilei
 - [ ] **întrebi contabila** cât din Digi și din curent se poate pune pe firmă (de obicei o parte, nu toată factura, dacă e și locuința ta)
+- [ ] **banii retrași din SkyPrivate** (dec 2026): îi spui contabilei și îi dai istoricul plății, ca să fie declarați corect
 - [ ] **copia buletinului lui tata** la contabilă (o trimiți direct ei, nu o salvăm aici)
 - [ ] **suma pe 2024** (de plătit, vorbită cu contabila): o anunți la telefon miercuri 2 dec și strângi dovezile (extrase de cont, facturi, contracte, chitanțe din 2024)
 

@@ -35,6 +35,7 @@ Dacă trebuie să mergi la ghișeu, mergi **joi 26** (după aterizare, dacă aju
 - [ ] **Fansly**
 - [ ] **Stripchat**: poza din albumul gratuit „Public” nu se poate selecta → o ștergi din interiorul albumului sau scrii la support (textul e în conversația „Ștergere conținut furat Reddit”, 29 nov); apoi închizi contul
 - [ ] **PurplePort** (portofoliu de model, contul „Cristiana Mariana”, inactiv de 3 luni): verifici ce poze sunt publice → le ștergi / închizi contul
+- [ ] **SkyPrivate** (4 dec): ✅ conținutul șters · ✅ retragerea banilor cerută · ⏳ după ce vin banii: descarci istoricul plăților (pentru contabilă), închizi contul și trimiți emailul către support (ștergerea profilului și de pe site-urile partenere, ex. chococams)
 - [ ] **Conturile vechi de videochat** (numele „missfoxyfire” și altele): **LiveJasmin, MyFreeCams (MFC), Chaturbate, SkyPrivate** și orice alt site de videochat pe care ai avut cont. Verifici dacă mai există, ștergi pozele și videoclipurile, apoi închizi contul.
 
 Pentru fiecare, în ordinea asta:
