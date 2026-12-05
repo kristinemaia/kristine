@@ -179,6 +179,8 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 26 nov | leakgallery | 5 | Take It Down | ✅ **șters** (confirmat de LeakGallery) | |
 | 25 nov | Bing, încă 8 rapoarte | | Microsoft | ✅ 2 aprobate (SIR25375136, SIR25375027) · ⚠️ 6 cer detalii (SIR25374624, 25374717, 25374840, 25374842, 25374953, 25375249) | de retrimis cu linkul exact + captura + numărul SIR |
 | 25 nov | babesgowild, fapachi | | adresa site-ului | ⚠️ emailul nu ajunge | prin hosting / Cloudflare |
+| 5 dec | camwhores.tv | 1 | DMCA | ✅ **șters** (pagina dă „not found”) | |
+| 5 dec | shemaleleaks | 2 | email + Cloudflare | ✅ **șters** (ambele pagini dau „not found”) | formularul Internet.bs nu mai e nevoie |
 | 4 dec | chococams (pagina cu profilul vechi SkyPrivate) | 1 | Google copyright | ⚠️ șters de Google, dar chococams a trimis **contranotificare** → Google îl repune în ~10 zile lucrătoare (în jur de 18 dec) | închizi SkyPrivate + ceri ștergerea profilului de la parteneri · email la chococams · Google: formularul de imagini intime + GDPR pentru același link |
 | 2 dec | honeyaffair | 1 | Take It Down (formularul site-ului) | ✅ **șters** („It is removed”, lucis.io) | emailurile către abuse@/contact@honeyaffair nu ajung, nu mai contează |
 | 2 dec | Google GDPR (ref. 3-8838000041955), reanalizarea | 3 | răspunsul în același fir | ✅ **aprobate**: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen → scoase din căutările din UE · poza wildskirts: deja scoasă (dacă o mai vezi, trimiți linkul exact din rezultate) | |
