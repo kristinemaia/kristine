@@ -2,6 +2,8 @@
 
 _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, în ordinea asta. Orice altceva (colaborări noi, idei noi) așteaptă sau se face doar dacă rămâne timp._
 
+> ⚖️ **Avocata: termen în ianuarie 2027** (dosarul fiscal). Până atunci: dovezile strânse, contul OnlyFans **neînchis** (e sursa dovezilor). Detaliile rămân doar la Kristine și la avocată.
+
 ## Săptămâna 7–13 dec (propusă duminică 6 dec, de confirmat cu Kristine)
 **Cele 3 taskuri cele mai importante:**
 1. 🇹🇷 **Permisul de ședere pe e-ikamet** (termen: jumătatea lui decembrie; fără el, data limită în Turcia e 13 ianuarie).
