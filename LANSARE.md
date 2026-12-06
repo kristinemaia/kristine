@@ -103,7 +103,7 @@ Le salvezi într-un **highlight nou: PROGRAM** (primul din stânga).
 - **Site:** banda neagră de sus (pe toate paginile) + butonul „Join by Monday · $10/month” pe training.html. Se ascund singure marți la 00:00 (`assets/site.js`, secțiunea 6). Urci zip-ul pe Netlify.
 - **Story-uri:** `brand/lansare/out/bf-1…3` (vin–dum), `bf-4-last-day` (luni). La bf-2 și bf-4: sticker Link spre `payhip.com/b/gWIHB`; la bf-4 și sticker-ul **Countdown** („Founding price ends”, luni 23:59).
 - **Reel-uri Black Friday** (`studio/custom-program/out/black-friday/`): **BF-A** (clipurile ei de la sală + pop-up-uri) → TikTok-ul mare @kmwellnessconcept și Instagram; **BF-B** (aplicația + notificări) → TikTok @kristinemaia11. Nu același clip pe ambele TikTok-uri.
-- [ ] **Marți 1 dec, dimineața: prețul nou în Payhip** ($15/lună pentru membrii noi). Verifici înainte în Payhip că membrii existenți rămân la $10 (dacă Payhip schimbă prețul tuturor, faci un plan nou de $15 și îl ascunzi pe cel de $10). Apoi schimbăm pe site „$10” în „$15” (training.html, butonul și textele).
+- [x] **Site-ul pe Netlify cu $15** (6 dec) · [ ] **prețul nou în Payhip** (6 dec, în lucru) ($15/lună pentru membrii noi). Verifici înainte în Payhip că membrii existenți rămân la $10 (dacă Payhip schimbă prețul tuturor, faci un plan nou de $15 și îl ascunzi pe cel de $10). Apoi schimbăm pe site „$10” în „$15” (training.html, butonul și textele).
 
 ## 4. Descrierile noi pentru reel-urile de program (în loc de „opening soon”)
 **P1 · I built a training app** (sâm 28)
