@@ -179,6 +179,7 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 26 nov | leakgallery | 5 | Take It Down | ✅ **șters** (confirmat de LeakGallery) | |
 | 25 nov | Bing, încă 8 rapoarte | | Microsoft | ✅ 2 aprobate (SIR25375136, SIR25375027) · ⚠️ 6 cer detalii (SIR25374624, 25374717, 25374840, 25374842, 25374953, 25375249) | de retrimis cu linkul exact + captura + numărul SIR |
 | 25 nov | babesgowild, fapachi | | adresa site-ului | ⚠️ emailul nu ajunge | prin hosting / Cloudflare |
+| 6 dec | kemono.cr (pagina Patreon 26302834) | 1 | DMCA ca proprietara contului Patreon → contact@kemono.email; revenire la hosting (iqweb.io, 21 nov) | 📨 de trimis | e scoasă din Google în UE (3-8838000041955) |
 | 5 dec | camwhores.tv | 1 | DMCA | ✅ **șters** (pagina dă „not found”) | |
 | 5 dec | shemaleleaks | 2 | email + Cloudflare | ✅ **șters** (ambele pagini dau „not found”) | formularul Internet.bs nu mai e nevoie |
 | 4 dec | chococams (pagina cu profilul vechi SkyPrivate) | 1 | Google copyright | ⚠️ șters de Google, dar chococams a trimis **contranotificare** → Google îl repune în ~10 zile lucrătoare (în jur de 18 dec) | închizi SkyPrivate + ceri ștergerea profilului de la parteneri · email la chococams · Google: formularul de imagini intime + GDPR pentru același link |

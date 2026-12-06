@@ -31,7 +31,7 @@ Dacă trebuie să mergi la ghișeu, mergi **joi 26** (după aterizare, dacă aju
 
 ## Conturile vechi de închis (în România, de pe 26 nov; reminder vineri 27 la 11:00)
 - [ ] **ManyVids**
-- [ ] **LoyalFans**
+- [ ] **LoyalFans** (6 dec): întâi transferul banilor din cont → istoricul plăților pentru contabilă → ștergi conținutul → închizi contul (pașii: îi cer lui Claude când ajung banii)
 - [ ] **Fansly**
 - [ ] **Stripchat**: poza din albumul gratuit „Public” nu se poate selecta → o ștergi din interiorul albumului sau scrii la support (textul e în conversația „Ștergere conținut furat Reddit”, 29 nov); apoi închizi contul
 - [ ] **PurplePort** (portofoliu de model, contul „Cristiana Mariana”, inactiv de 3 luni): verifici ce poze sunt publice → le ștergi / închizi contul
