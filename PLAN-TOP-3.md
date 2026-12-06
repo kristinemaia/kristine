@@ -2,6 +2,24 @@
 
 _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, în ordinea asta. Orice altceva (colaborări noi, idei noi) așteaptă sau se face doar dacă rămâne timp._
 
+## Săptămâna 7–13 dec (propusă duminică 6 dec, de confirmat cu Kristine)
+**Cele 3 taskuri cele mai importante:**
+1. 🇹🇷 **Permisul de ședere pe e-ikamet** (termen: jumătatea lui decembrie; fără el, data limită în Turcia e 13 ianuarie).
+2. 🐸 **Conturile vechi închise pe rând, după ce vin banii** (SkyPrivate → LoyalFans; OnlyFans: antifrauda) + **Kemono** (DMCA ca proprietara Patreon) + **SkyPrivate/chococams** înainte de ~18 dec.
+3. 🚀 **Reclama „7 days free”** publicată (reel + postare + story) + **Trendyol** (înscrierea) + **primele 20 de rețete** pentru planul de mâncare.
+
+| Zi | 🐸 Ștergere (11:43) | 🏋️ Sală | 🚀 Level Up / 🎮 Stream | Altele |
+|---|---|---|---|---|
+| **Lun 7** | Kemono: DMCA + revenirea la iqweb · OnlyFans: linkurile scoase din profil | antrenament | reclama „7 days free” (reel) 18:00 · stream | 🐶 pozele cu Jimmy (dacă vrei merch de Crăciun) |
+| **Mar 8** | Bing: cele 6 rapoarte | cardio | story „7 days free” · Trendyol: înscrierea + email la Sara | e-ikamet: actele |
+| **Mie 9** | reveniri la 7 zile (aplicația → „De revenit”) | antrenament | postarea „7 days free” · stream | e-ikamet: cererea depusă |
+| **Joi 10** | conturile vechi (banii veniți?) | cardio | 5 rețete trimise lui Claude · stream | |
+| **Vin 11** | sesiunea zilnică | antrenament | reel de la sală 18:00 · stream | |
+| **Sâm 12** | căutarea săptămânală (🔎, cu VPN) | cardio | doar story-uri | |
+| **Dum 13** | liber | | | 16:47 planul săptămânii |
+
+**Sala: 5 antrenamente, din care 3 cardio.** IMPAKT n-a acceptat $150 (a trimis doar invitația pe Discord): nu mai insistăm.
+
 ## Săptămâna 30 nov – 6 dec (propusă duminică 29 nov, de confirmat cu Kristine)
 **Cele 3 taskuri cele mai importante:**
 1. 🐸 **Contestațiile Google** (celebexposed + xpics.me) cu conturile vechi închise + **cele 6 rapoarte Bing** retrimise.
