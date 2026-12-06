@@ -30,6 +30,7 @@ Dacă trebuie să mergi la ghișeu, mergi **joi 26** (după aterizare, dacă aju
 - [ ] îi cumperi din farmacie înainte să pleci și îi pui în **bagajul de mână**, cu rețeta
 
 ## Conturile vechi de închis (în România, de pe 26 nov; reminder vineri 27 la 11:00)
+- [ ] **OnlyFans** (6 dec): încă activ, blocat de o problemă de antifraudă → rezolvăm cu support-ul OnlyFans → transferul banilor → istoricul pentru contabilă → arhivezi postările → închizi contul. Până atunci: fără fața ta în poza de profil și în copertă, numele afișat schimbat.
 - [ ] **ManyVids**
 - [ ] **LoyalFans** (6 dec): întâi transferul banilor din cont → istoricul plăților pentru contabilă → ștergi conținutul → închizi contul (pașii: îi cer lui Claude când ajung banii)
 - [ ] **Fansly**
