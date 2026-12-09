@@ -109,5 +109,16 @@ Secțiunea e sus în pagină, după lista „Ce ai de trimis”.
 - **🤖 Copiază pentru Claude:** scrii ce vrei („spune-le că e urgent”), apeși butonul și lipești textul într-o conversație cu Claude: primești emailul scris.
 - **➕ Adaugă un mesaj:** pentru emailurile pe care programul nu le-a găsit singur. Lipești textul, alegi site-ul, și apare la „Mesaje primite” cu aceleași butoane.
 
+## 📥 Actualizare de la Claude
+Când îi spui lui Claude în conversație ce ai trimis, ce s-a șters sau ce ți-au răspuns, îți dă un bloc de text care începe cu `{"claude": 1`. Copiezi tot blocul, cu acoladele de la început și de la sfârșit, și îl lipești în raport, la **📥 Actualizare de la Claude**. Apoi apeși **Aplică actualizarea**.
+
+Blocul poate face doar ce ai face și tu cu butoanele:
+- bifează unde ai trimis (Google, Bing, site, hosting) și când;
+- marchează un site ca rezolvat sau ascuns;
+- pune o notiță 📝 pe cardul site-ului;
+- adaugă linkuri sau mesaje.
+
+Nu poate atinge parolele, cheile sau conturile de email. Sub buton vezi ce s-a făcut (✓) și ce n-a mers (✗).
+
 ## 🔑 Cheia SerpApi (căutarea pe Google/Bing)
 Fără cheie, căutarea automată e oprită. În pagină, la „🔎 Caută conținut nou”, ai pașii: cont gratuit pe serpapi.com → Dashboard → „Your Private API Key” → o lipești în pagină → **Salvează cheia**. Programul o verifică și o scrie singur în chei.txt.

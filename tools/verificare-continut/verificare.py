@@ -1576,7 +1576,7 @@ def vedere(stare, interactiv=False, token=''):
             'registrar': si.get('registrar'), 'contact': si.get('contact'),
             'ue': bool(g and g.get('tara') in UE),
             'site_trimis': min(((e.get('trimis') or {}).get('site') for e in es if (e.get('trimis') or {}).get('site')), default=None),
-            'manual_adult': si.get('adult'), 'stiu': si.get('stiu'), 'rezolvat': si.get('rezolvat'),
+            'manual_adult': si.get('adult'), 'stiu': si.get('stiu'), 'rezolvat': si.get('rezolvat'), 'nota': si.get('nota'),
             'emailuri': [{**x, 'zi': scurt(x['data']), 'nou': zile_de_la(x['data']) < ZILE_NOU}
                          for x in reversed([y for y in (si.get('emailuri') or [])
                                             if y['tip'] == 'trimis' or e_relevant(y['subiect'], y.get('text', ''))][-6:])],
@@ -1639,7 +1639,8 @@ def vedere(stare, interactiv=False, token=''):
             'domenii': sorted({domeniu(u) for u, e in stare['linkuri'].items() if not e_propriu(u)}), 'intrebare': intrebare_implicita(stare), 'cautari_nume': CAUTARI,
             'cautare_acum': {**(stare.get('cautare_acum') or {}), 'zi': scurt((stare.get('cautare_acum') or {}).get('data'))}
                             if stare.get('cautare_acum') else None,
-            'texte': TEXTE, 'formulare': FORMULARE, 'zile_site': ZILE_REVENIRE_SITE}
+            'texte': TEXTE, 'formulare': FORMULARE, 'zile_site': ZILE_REVENIRE_SITE,
+            'claude_ultima': stare.get('claude_ultima')}
 
 
 # ───────────── Ce apeși în raport ─────────────
@@ -1707,6 +1708,12 @@ def aplica(stare, a):
                     si.pop(k, None)
                 else:
                     si[k] = bool(a[k])
+        if 'text' in a:   # notiță scrisă (de tine sau din „Actualizare de la Claude”)
+            t = str(a.get('text') or '').strip()[:600]
+            if t:
+                si['nota'] = {'text': t, 'data': str(a.get('data_nota') or cand)[:16]}
+            else:
+                si.pop('nota', None)
     elif tip == 'semnatura':
         stare['semnatura'] = {'nume': str(a.get('nume', ''))[:200].strip(), 'email': str(a.get('email', ''))[:200].strip()}
     elif tip == 'email_adauga':
@@ -1809,8 +1816,70 @@ def aplica(stare, a):
         for x in (stare.get('cautare_acum') or {}).get('rezultate', []):
             if cheie(x['url']) in adaugate:
                 x['stiut'] = True
+    elif tip == 'de_la_claude':
+        aplica_claude(stare, str(a.get('text', '')), cand)
     else:
         raise ValueError('acțiune necunoscută')
+
+
+# Ce poate face un bloc „Actualizare de la Claude” (fără parole, chei sau conturi de email).
+PERMISE_CLAUDE = ('trimis', 'site_sters', 'ignora', 'adult', 'nota_site', 'manual', 'adauga',
+                  'mesaj_adauga', 'email_rezolvat', 'poze')
+
+
+def aplica_claude(stare, text, cand):
+    """Blocul pe care ți-l dă Claude în conversație: {"claude": 1, "actiuni": [{"tip": ...}, ...]}."""
+    i, j = text.find('{'), text.rfind('}')
+    if i < 0 or j < i:
+        raise ValueError('Nu găsesc blocul de la Claude. Copiază tot textul dintre acolade, cu tot cu ele.')
+    try:
+        data = json.loads(text[i:j + 1])
+    except ValueError:
+        raise ValueError('Blocul de la Claude nu e copiat întreg. Copiază-l din nou, de la prima la ultima acoladă.')
+    actiuni = data.get('actiuni') if isinstance(data, dict) else None
+    if not isinstance(actiuni, list) or not actiuni:
+        raise ValueError('Blocul nu are nicio actualizare.')
+    facute, erori = [], []
+    for x in actiuni[:200]:
+        if not isinstance(x, dict) or x.get('tip') not in PERMISE_CLAUDE:
+            erori.append(f"„{(x or {}).get('tip') if isinstance(x, dict) else x}”: nu e o actualizare permisă")
+            continue
+        x = {k: v for k, v in x.items() if k != 'token'}
+        if x['tip'] == 'nota_site':
+            x.setdefault('data_nota', cand)   # la repornire, notița își păstrează data
+        try:
+            if x['tip'] == 'manual' and x.get('url') not in stare['linkuri']:
+                k = cheie(str(x.get('url', '')))
+                x['url'] = next((u for u in stare['linkuri'] if cheie(u) == k), x.get('url'))
+            aplica(stare, x)
+            scrie_jurnal(x)
+            facute.append(x.get('descriere') or descrie_actiune(x))
+        except Exception as e:
+            erori.append(f"{descrie_actiune(x)}: {e}")
+    stare['claude_ultima'] = {'data': cand, 'facute': facute, 'erori': erori,
+                              'titlu': str(data.get('titlu') or '')[:200]}
+
+
+def descrie_actiune(x):
+    t, d = x.get('tip'), x.get('domeniu') or ''
+    if t == 'trimis':
+        nume = dict(CANALE).get(x.get('canal'), x.get('canal'))
+        return f"{d or 'toate'}: trimis la {nume}" + (f" pe {x['data']}" if x.get('data') else ' (anulat)')
+    if t == 'site_sters':
+        return f"{d}: s-a rezolvat" if x.get('valoare', True) else f"{d}: nu mai e rezolvat"
+    if t == 'ignora':
+        return f"{d or x.get('url', '')}: ascuns (nu e cu tine)"
+    if t == 'nota_site':
+        return f"{d}: notiță" + (f" „{str(x.get('text'))[:60]}”" if x.get('text') else '')
+    if t == 'manual':
+        return f"link marcat {x.get('stare', 'automat')}"
+    if t == 'adauga':
+        return 'linkuri noi adăugate'
+    if t == 'mesaj_adauga':
+        return f"mesaj adăugat{(' pentru ' + d) if d else ''}"
+    if t == 'adult':
+        return f"{d}: conținut furat = {x.get('valoare')}"
+    return str(t)
 
 
 # ───────────── Raportul ─────────────
@@ -2007,6 +2076,7 @@ h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 8px}h3{font-siz
 .card.de_revenit{border-left-color:#e08a00}.card.astept{border-left-color:#a7a09b}
 .ch{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:10px}
 .tag{font-size:12px;background:var(--gri-bg);border-radius:20px;padding:2px 9px}
+.nota{margin:6px 0;padding:6px 10px;background:#fff8e1;border-radius:6px}.rau{color:#b3261e}
 .rez{margin:10px 0;padding-bottom:8px;border-bottom:1px solid #eee}.rez.stiut{opacity:.6}
 .tag.nou{background:var(--acc-bg);color:var(--acc);font-weight:600}
 .canale{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:8px}
@@ -2319,6 +2389,7 @@ function card(g) {
       LIVE && h('button', {class: 'sec', title: 'Tot site-ul trece la „Șterse”. Dacă verificarea găsește linkuri tot online, le readuce.',
         onclick: e => { if (confirm('S-a rezolvat ' + g.domeniu + ' (au șters tot)?'))
           act({tip: 'site_sters', domeniu: g.domeniu, valoare: true}, e.target); }}, '✅ S-a rezolvat')),
+    g.nota && h('p', {class: 'nota'}, '📝 ' + g.nota.text + ' ', h('span', {class: 'mut'}, '(' + String(g.nota.data || '').slice(0, 10) + ')')),
     h('div', {class: 'canale'}, g.canale.map(k => canal(g, k))),
     g.emailuri.length > 0 && h('div', {class: 'em'}, h('b', {}, '📧 Din email: '), h('ul', {}, g.emailuri.map(emLi))),
     det('l-' + g.domeniu, 'Linkurile (' + g.linkuri.length + ')',
@@ -2440,6 +2511,15 @@ function cautareSect() {
     R && [h('h3', {}, 'Rezultatele pentru „' + R.q + '” · ' + R.zi + ' · ' + nr(R.rezultate.filter(x => !x.stiut).length, 'rezultat nou', 'rezultate noi')),
       R.rezultate.length ? h('ul', {class: 'll'}, R.rezultate.map(rezultat)) : h('p', {class: 'ok'}, 'Niciun rezultat nou. 💚'),
       LIVE && h('button', {class: 'mic sec', onclick: e => act({tip: 'cautare_inchide'}, e.target)}, 'Închide rezultatele')])];
+}
+function claudeSect() {
+  const ta = h('textarea', {placeholder: 'Lipește aici blocul pe care ți l-a dat Claude în conversație (începe cu {"claude": 1 ...).'});
+  const U = D.claude_ultima;
+  return [h('h2', {}, '📥 Actualizare de la Claude'), h('div', {class: 'box'},
+    h('p', {class: 'mut'}, 'Când vorbești cu Claude despre ce ai trimis, ce s-a șters sau ce ți-au răspuns, îți dă un bloc de text. Îl lipești aici și apeși butonul: bifele și notițele se fac singure.'),
+    ta, h('button', {onclick: e => { if (ta.value.trim()) act({tip: 'de_la_claude', text: ta.value}, e.target); }}, 'Aplică actualizarea'),
+    U && h('div', {class: 'em'}, h('b', {}, 'Ultima actualizare (' + String(U.data || '').slice(0, 16).replace('T', ' ') + ')' + (U.titlu ? ': ' + U.titlu : '')),
+      h('ul', {}, U.facute.map(t => h('li', {class: 'ok'}, '✓ ' + t)), U.erori.map(t => h('li', {class: 'rau'}, '✗ ' + t)))))];
 }
 function adauga() {
   const ta = h('textarea', {placeholder: 'Lipește aici linkuri noi (de la Internet Removals, din Google...), câte unul pe rând.'});
@@ -2620,6 +2700,7 @@ function randeaza() {
     D.neverificate.length > 0 && [h('h2', {}, '🟠 Profiluri neverificate (' + D.neverificate.length + ')'), neverificate()],
     h('h2', {}, '🟢 Șterse (' + D.sterse.length + ')'), sterse(),
     D.ignorate.length > 0 && [h('h2', {}, 'Ascunse (' + D.ignorate.length + ')'), ignorate()],
+    LIVE && claudeSect(),
     LIVE && adauga(),
     LIVE && pozeSect(),
     LIVE && conturiSect(),
