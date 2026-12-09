@@ -65,6 +65,7 @@ _✅ Vorbit cu contabila (6 dec)._
 Factura de curent de la sediu (PEenergie) merge lunar la contabilă, împreună cu celelalte facturi și extrasul de cont (cum ai trimis pe 28 oct pentru octombrie).
 
 **De trimis la contabilă cu facturile pe noiembrie:**
+- [ ] **facturile Linktree** (abonamentul plătit): le descarci din Linktree → **Settings / Account → Billing** (sau din emailurile de plată de la Linktree) și le trimiți contabilei ca cheltuială a firmei (promovare); o întrebi dacă de acum plătești abonamentul cu **cardul firmei**
 - [ ] **factura Payhip Videos** (5 $/lună, din 17 nov), din Payhip: Account → Billing sau emailul de confirmare
 - [ ] **chitanța Battle.net** (abonamentul la joc, 17 nov). O descarci din contul Battle.net: **Account → Transaction History (Istoricul tranzacțiilor)** → chitanța, ca PDF.
 - [ ] o întrebi dacă o poate trece pe firmă ca **cheltuială pentru stream**, deși chitanța e pe numele tău, nu pe firmă; și dacă e mai bine să plătești de acum abonamentul cu **cardul firmei**, ca să fie clar cheltuială a firmei.
