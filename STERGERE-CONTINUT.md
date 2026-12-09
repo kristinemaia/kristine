@@ -54,7 +54,7 @@ _Doar numele site-urilor, fără linkuri. ✅ = șters · 📨 = trimis, aștept
 | Site | Ce am trimis | Hosting | Stare |
 |---|---|---|---|
 | Camwhores (.us.com, .video) | DMCA 28–30 oct · revenire 20 nov · rețeaua lor CW-AS 20 nov · furnizorii Hurricane Electric + Gigahost 20 nov · uvensys 21 nov | rețea proprie (Amsterdam/Norvegia) | 📨 aștept |
-| Fapello.ru + Erome.vip | hosting Infrawire/WEDEPLOY, Olanda (abuse@ipbnb.com), 20–21 nov | același server | 📨 aștept |
+| Fapello.ru + Erome.vip | hosting Infrawire/WEDEPLOY, Olanda (abuse@ipbnb.com), 20–21 nov · erome.vip: registrarul **Porkbun**, plângere prin formular pe 9 dec, ID **6b19c9aa6064d154edf856f7** (stadiul: abuse.cleandns.space/porkbun → Check Report Status) | același server | 📨 aștept |
 | Kemono | DDoS-Guard / IQWeb (abuse@iqweb.io), 20 nov | Belize | 📨 șanse mici |
 | CelebExposed | final notice + KoDDoS/Amarutu | Amsterdam | 🎫 tichet 149736 |
 | Masterfap | KoDDoS/Amarutu, 21 nov | Amsterdam | 🎫 tichet 012106 |
