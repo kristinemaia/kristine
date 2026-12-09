@@ -2,6 +2,9 @@
 
 _20 nov 2026. Verificat pe web azi. Unde nu există email, aplici din formular sau din rețeaua de afiliere. Confirmă pe site-ul brandului înainte să trimiți._
 
+## ⭐ Regula Kristinei (9 dec 2026)
+**Accept doar colaborări plătite, cu tarif fix stabilit în avans.** La ofertele doar pe comision, vouchere, cod de creator sau procent din banii din chat răspundem politicos că lucrezi doar cu tarif fix și cerem oferta cu buget. Exemple: Trendyol TrendFam, Dadi Kingdom, Landmark. (IMPAKT: tarif fix cerut, $150/stream.)
+
 ## Părerea mea, pe scurt
 - **Brandurile mari (Gymshark, Alphalete, Oner Active) nu iau propuneri pe email.** Gymshark spune clar că nu are email și nici formular pentru sportivi, ci își caută singuri oamenii. Acolo intri prin **afiliere** (comision cu linkul tău), postezi bine cu hainele lor și îi etichetezi. Așa te observă.
 - **Șansele reale** (produse gratuite, apoi bani) sunt la brandurile mijlocii, cu programe deschise: **Fabletics, Better Bodies / GASP, Halara, AYBL, Paragon**.
