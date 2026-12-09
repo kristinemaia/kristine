@@ -62,6 +62,7 @@ _Doar numele site-urilor, fără linkuri. ✅ = șters · 📨 = trimis, aștept
 | Nudogram (cn., sk.) | final notice + Cloudflare (2d8a742946081344) | Cloudflare | 📨 |
 | Fapachi | final notice + Cloudflare (5c0a4ea535f027a0) | Cloudflare | 📨 |
 | WildSkirts | final notice + Cloudflare (139ae1f442850a32) | Cloudflare | 📨 |
+| thefap.net: a doua plângere prin formular (9 dec), ID **6b19ce9a8737dd01e5ec222d** (stadiul: abuse.cleandns.space/porkbun → Check Report Status) | | | 📨 aștept |
 | thefap.net, fapello.com, nudostar, epawg, fapopedia, thefappeningblog, leaked.fans, fapeza, thothd, anacams, chococams, myteenwebcam | formulare Cloudflare, 21 nov (15 confirmări primite) | Cloudflare | 📨 aștept hostingul |
 | Erothots | cererea e scrisă, dar **nu există adresă de abuz** (IP Vendetta, AS209101; RIPE și ipinfo dau eroare) | Seychelles | ❌ prin hosting · ✅ inclus la Google |
 | ytboob | site-ul pare închis | — | doar Google |
