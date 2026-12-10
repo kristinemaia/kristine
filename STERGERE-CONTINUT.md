@@ -184,6 +184,7 @@ ManyVids · LoyalFans · Fansly · **SkyPrivate** · LiveJasmin · MyFreeCams ·
 | 5 dec | camwhores.tv | 1 | DMCA | ✅ **șters** (pagina dă „not found”) | |
 | 5 dec | shemaleleaks | 2 | email + Cloudflare | ✅ **șters** (ambele pagini dau „not found”) | formularul Internet.bs nu mai e nevoie |
 | 4 dec | chococams (pagina cu profilul vechi SkyPrivate) | 1 | Google copyright | ⚠️ șters de Google, dar chococams a trimis **contranotificare** → Google îl repune în ~10 zile lucrătoare (în jur de 18 dec) | închizi SkyPrivate + ceri ștergerea profilului de la parteneri · email la chococams · Google: formularul de imagini intime + GDPR pentru același link |
+| 10 dec | chococams (profilul vechi SkyPrivate) | 1 | — | ✅ **pagina dă „not found”** (văzut de Kristine) → contranotificarea nu mai contează: Google nu poate repune o pagină care nu mai există | captură cu data · închizi SkyPrivate când vin banii, ca să nu reapară |
 | 2 dec | honeyaffair | 1 | Take It Down (formularul site-ului) | ✅ **șters** („It is removed”, lucis.io) | emailurile către abuse@/contact@honeyaffair nu ajung, nu mai contează |
 | 2 dec | Google GDPR (ref. 3-8838000041955), reanalizarea | 3 | răspunsul în același fir | ✅ **aprobate**: of.celebexposed, wildskirts (postarea), reddit StandingNudeWomen → scoase din căutările din UE · poza wildskirts: deja scoasă (dacă o mai vezi, trimiți linkul exact din rezultate) | |
 | 1 dec | shemaleleaks (registrar Internet.bs) | 2 | email | ⚠️ adresa nu mai e citită | formularul abuse.cleandns.space/keysystems |
