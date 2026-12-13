@@ -4,6 +4,24 @@ _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, 
 
 > ⚖️ **Avocata: termen în ianuarie 2027** (dosarul fiscal). Până atunci: dovezile strânse, contul OnlyFans **neînchis** (e sursa dovezilor). Detaliile rămân doar la Kristine și la avocată.
 
+## Săptămâna 14–20 dec (propusă duminică 13 dec, de confirmat cu Kristine)
+**Cele 3 taskuri cele mai importante:**
+1. 🇹🇷 **Permisul de ședere: cererea depusă pe e-ikamet** (luni, cu Cem). Limita fără permis e 13 ianuarie.
+2. 🐸 **OnlyFans:** verificarea cerută de James (cererea 20530339: poza cu buletinul + hârtia cu data și @username), ca să le șteargă postările; apoi facturile de plată descărcate din ambele conturi (Statements). **LoyalFans:** retragerea banilor pe 16 dec, extrasele, apoi închiderea.
+3. 🚀 **Reclama „7 days free”** (dacă nu e încă publicată) + **primele 20 de rețete**.
+
+| Zi | 🐸 Ștergere (11:43) | 🏋️ Sală | 🚀 Level Up / 🎮 Stream | Altele |
+|---|---|---|---|---|
+| **Lun 14** | OnlyFans: poza de verificare trimisă lui James | antrenament | reel „7 days free” · stream | 🇹🇷 **e-ikamet cu Cem** |
+| **Mar 15** | fapello.ru: formularul GDPR (textul B) · Kemono: DMCA + revenirea la iqweb | cardio | story-uri · 5 rețete | |
+| **Mie 16** | **LoyalFans: retragerea banilor + extrasele** · CleanDNS: stadiul erome.vip și thefap.net | antrenament | postare Level Up · stream | |
+| **Joi 17** | SkyPrivate: istoricul plăților descărcat, apoi închiderea · OnlyFans: facturile din ambele conturi | cardio | 5 rețete · stream | 🧾 facturile Linktree la contabilă |
+| **Vin 18** | Bing: cele 6 rapoarte · reveniri la 7 zile | antrenament | reel de la sală · stream | |
+| **Sâm 19** | căutarea săptămânală (🔎, cu VPN) | cardio | doar story-uri | |
+| **Dum 20** | liber | | | 16:47 planul săptămânii |
+
+**Sala: 5 antrenamente, din care 3 cardio.** Collab-uri: doar cele plătite, cu sumă fixă (Landmark a refuzat suma fixă, deci nu mai continuăm).
+
 ## Săptămâna 7–13 dec (propusă duminică 6 dec, de confirmat cu Kristine)
 **Cele 3 taskuri cele mai importante:**
 1. 🇹🇷 **Permisul de ședere pe e-ikamet** (termen: jumătatea lui decembrie; fără el, data limită în Turcia e 13 ianuarie).
