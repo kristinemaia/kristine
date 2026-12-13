@@ -12,7 +12,7 @@ _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, 
 
 | Zi | 🐸 Ștergere (11:43) | 🏋️ Sală | 🚀 Level Up / 🎮 Stream | Altele |
 |---|---|---|---|---|
-| **Lun 14** | OnlyFans: poza de verificare trimisă lui James | antrenament | reel „7 days free” · stream | 🇹🇷 **e-ikamet cu Cem** · 🧾 **mesaj la contabilă: depunerea și plata pe persoană fizică pentru 2024** |
+| **Lun 14** | OnlyFans: poza de verificare trimisă lui James | antrenament | reel „7 days free” · stream | 🇹🇷 **e-ikamet cu Cem** · ⚖️ **întâi avocata, apoi contabila: întrebarea despre 2024 pe persoană fizică (nu plătești nimic înainte de răspunsul avocatei)** |
 | **Mar 15** | fapello.ru: formularul GDPR (textul B) · Kemono: DMCA + revenirea la iqweb | cardio | story-uri · 5 rețete | |
 | **Mie 16** | **LoyalFans: retragerea banilor + extrasele** · CleanDNS: stadiul erome.vip și thefap.net | antrenament | postare Level Up · stream | |
 | **Joi 17** | SkyPrivate: istoricul plăților descărcat, apoi închiderea · OnlyFans: facturile din ambele conturi | cardio | 5 rețete · stream | 🧾 facturile Linktree la contabilă |
