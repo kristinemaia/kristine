@@ -4,6 +4,24 @@ _Programul Level Up e gata. Din acum, aproape tot timpul merge în 3 direcții, 
 
 > ⚖️ **Avocata: termen în ianuarie 2027** (dosarul fiscal). Până atunci: dovezile strânse, contul OnlyFans **neînchis** (e sursa dovezilor). Detaliile rămân doar la Kristine și la avocată.
 
+## Săptămâna 21–27 dec, Crăciunul (propusă duminică 20 dec, de confirmat cu Kristine)
+**Cele 3 taskuri cele mai importante:**
+1. 🔐 **Conturile în siguranță:** Twitch (numele schimbat pe 19 dec: verificat dacă a fost Kristine), TikTok @kristinemaia_, Battle.net: parolă nouă + verificare în 2 pași. **Conturile vechi închise:** SkyPrivate, LoyalFans (după bani), ManyVids (verificat).
+2. 🐸 **Ștergerea:** fapello.ru doar prin Google (GDPR), pentru că emailul lor nu primește nimic; Bing (6); revenirile la 7 zile; răspunsurile (thefap prin Private by Design, myteenwebcam, KoDDoS).
+3. 🚀 **Level Up de Crăciun / Anul Nou:** o postare „New Year, new you” + story-uri; TrendFam retrimis (România + Helena Reich); Payhip: cardul actualizat (abonamentul la videouri).
+
+| Zi | 🐸 Ștergere (11:43) | 🏋️ Sală | 🚀 Level Up / 🎮 Stream | Altele |
+|---|---|---|---|---|
+| **Lun 21** | conturile: Twitch, TikTok vechi, Battle.net (securitate) | antrenament | Payhip: cardul · stream | |
+| **Mar 22** | fapello.ru: GDPR la Google · Bing (6) | cardio | TrendFam retrimis · story-uri | |
+| **Mie 23** | revenirile la 7 zile + răspunsurile din Gmail | antrenament | postare „New Year, new you” · stream | |
+| **Joi 24** | scurt: doar emailurile | cardio | story de Crăciun | 🎄 Ajunul |
+| **Vin 25** | liber | | | 🎄 Crăciunul |
+| **Sâm 26** | căutarea săptămânală (🔎, cu VPN) | antrenament ușor | story-uri | |
+| **Dum 27** | liber | | | 16:47 planul săptămânii |
+
+**Sala: 5 antrenamente, din care 3 cardio** (în săptămâna de Crăciun, 4 e foarte bine).
+
 ## Săptămâna 14–20 dec (propusă duminică 13 dec, de confirmat cu Kristine)
 **Cele 3 taskuri cele mai importante:**
 1. 🇹🇷 **Permisul de ședere: cererea depusă pe e-ikamet** (luni, cu Cem). Limita fără permis e 13 ianuarie.
