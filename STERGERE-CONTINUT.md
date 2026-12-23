@@ -66,7 +66,7 @@ _Doar numele site-urilor, fără linkuri. ✅ = șters · 📨 = trimis, aștept
 | thefap.net, fapello.com, nudostar, epawg, fapopedia, thefappeningblog, leaked.fans, fapeza, thothd, anacams, chococams, myteenwebcam | formulare Cloudflare, 21 nov (15 confirmări primite) | Cloudflare | 📨 aștept hostingul |
 | Erothots | cererea e scrisă, dar **nu există adresă de abuz** (IP Vendetta, AS209101; RIPE și ipinfo dau eroare) | Seychelles | ❌ prin hosting · ✅ inclus la Google |
 | ytboob | site-ul pare închis | — | doar Google |
-| bimbimmodels (WordPress) | ⏳ wordpress.com/abuse | WordPress.com | ⏳ |
+| bimbimmodels (WordPress) | raport la WordPress.com (Automattic) | WordPress.com | ✅ **site-ul șters de WordPress pe 23 dec** |
 
 ### Platforme mari
 | Unde | Ce | Stare |
